@@ -18,15 +18,28 @@
 
     <entry key='mail.debug'>true</entry>
 
-    <entry key='database.driver'>org.h2.Driver</entry>
-    <entry key='database.url'>jdbc:h2:./target/database</entry>
-    <entry key='database.user'>sa</entry>
-    <entry key='database.password' />
+   <entry key="database.driver">org.postgresql.Driver</entry>
+    <entry key="database.url">jdbc:postgresql://localhost:5432/traccar</entry>
+    <entry key="database.user">traccar</entry>
+    <entry key="database.password">traccar</entry>
 
     <!--<entry key='server.instantAcknowledgement'>true</entry>
     <entry key='server.buffering.threshold'>5000</entry>-->
 
     <entry key='atrack.custom'>true</entry>
-    <entry key='intellitrac.port'>6037</entry>
+    <entry key='intellitrac.port'>6037</entry> 
+    <entry key='osmand.port'>5055</entry> 
+    <entry key='web.registration'>true</entry>
+    <entry key='web.origin'>http://localhost:3000</entry>
+    <entry key='teltonika.port'>5027</entry>
 
-</properties>
+    <entry key='mail.smtp.host'>smtp.gmail.com</entry>
+    <entry key='mail.smtp.port'>587</entry>
+    <entry key='mail.smtp.starttls.enable'>true</entry>
+    <entry key='mail.smtp.auth'>true</entry>
+    <entry key='mail.smtp.from'>diamadou266@gmail.com</entry>
+    <entry key='mail.smtp.username'>diamadou266@gmail.com</entry>
+    <entry key='mail.smtp.password'>nwph ghdl qdde ngtq</entry>
+
+
+</properties>  

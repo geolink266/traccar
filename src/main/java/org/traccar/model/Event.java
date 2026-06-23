@@ -70,6 +70,8 @@ public class Event extends Message {
     public static final String TYPE_DRIVER_CHANGED = "driverChanged";
     public static final String TYPE_MEDIA = "media";
 
+    public static final String TYPE_POSITION_RECEIVED = "positionReceived";
+
     private Date eventTime;
 
     public Date getEventTime() {
